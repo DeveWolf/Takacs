@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estudio de belleza takacs</title>
+<meta name="description" content="Uñas, pestañas y estilismo. Reserva tu cita por WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#" class="logo brand-name" data-brand>Studio Takacs</a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#servicios">Servicios</a>
+      <a href="#unas">Uñas</a>
+      <a href="#pestanas">Pestañas</a>
+      <a href="#estilismo">Estilismo</a>
+      <a href="#galeria">Galería</a>
+      <a href="#reserva">Reserva</a>
+    </nav>
+
+    <a class="btn btn-wine header-cta" id="whatsCta" target="_blank" rel="noopener">
+      Reservar cita
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Estudio de belleza Takacs · Lima, Perú</p>
+    <h1 class="hero-title">
+      Uñas, mirada y estilo<br>que <em>cuentan tu historia</em>
+    </h1>
+    <p class="hero-copy">
+      Un espacio dedicado al detalle: manicura y uñas esculpidas, extensión de pestañas
+      pelo a pelo y asesoría de imagen, pensados para que salgas sintiéndote exactamente
+      como quieres verte.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-wine" id="whatsCtaHero" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+      <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+
+  <!-- Signature element: swatch wall -->
+  <div class="swatch-wall" role="tablist" aria-label="Categorías de servicio">
+    <button class="swatch" data-target="unas" style="--swatch-color:#7A2A3D;" role="tab">
+      <span class="swatch-bottle"></span>
+      <span class="swatch-label">Uñas</span>
+    </button>
+    <button class="swatch" data-target="pestanas" style="--swatch-color:#3A2E3F;" role="tab">
+      <span class="swatch-bottle"></span>
+      <span class="swatch-label">Pestañas</span>
+    </button>
+    <button class="swatch" data-target="estilismo" style="--swatch-color:#B08D57;" role="tab">
+      <span class="swatch-bottle"></span>
+      <span class="swatch-label">Estilismo</span>
+    </button>
+    <button class="swatch" data-target="galeria" style="--swatch-color:#7C8A6B;" role="tab">
+      <span class="swatch-bottle"></span>
+      <span class="swatch-label">Galería</span>
+    </button>
+    <button class="swatch" data-target="reserva" style="--swatch-color:#D98A98;" role="tab">
+      <span class="swatch-bottle"></span>
+      <span class="swatch-label">Reserva</span>
+    </button>
+  </div>
+</section>
+
+<!-- ===== SERVICIOS INTRO ===== -->
+<section class="services-intro" id="servicios">
+  <p class="eyebrow">Lo que hacemos</p>
+  <h2 class="section-title">Tres oficios, un mismo cuidado</h2>
+  <p class="section-copy">
+    Cada servicio se trabaja con productos de calidad y tiempo suficiente para que
+    el resultado dure. Elige uno o combina varios en la misma visita.
+  </p>
+</section>
+
+<!-- ===== UÑAS ===== -->
+<section class="service-block" id="unas">
+  <div class="service-visual" data-pattern="unas" aria-hidden="true"></div>
+  <div class="service-content">
+    <p class="eyebrow">Manicura &amp; uñas esculpidas</p>
+    <h3 class="service-title">Uñas</h3>
+    <p class="service-copy">
+      Esmaltado semipermanente, esculpidas en gel o acrílico, nail art fino y cuidado
+      de cutícula. Diseños a medida, desde looks minimalistas hasta piezas elaboradas.
+    </p>
+    <ul class="service-list">
+      <li><span>Esmaltado semipermanente</span><span class="price">S/ 35</span></li>
+      <li><span>Uñas esculpidas (gel)</span><span class="price">S/ 60</span></li>
+      <li><span>Nail art / diseño personalizado</span><span class="price">Desde S/ 10</span></li>
+      <li><span>Spa de manos</span><span class="price">S/ 25</span></li>
+    </ul>
+    <a class="btn btn-line" id="whatsCtaUnas" target="_blank" rel="noopener">Reservar uñas</a>
+  </div>
+</section>
+
+<!-- ===== PESTAÑAS ===== -->
+<section class="service-block reverse" id="pestanas">
+  <div class="service-visual" data-pattern="pestanas" aria-hidden="true"></div>
+  <div class="service-content">
+    <p class="eyebrow">Extensión &amp; lifting</p>
+    <h3 class="service-title">Pestañas</h3>
+    <p class="service-copy">
+      Extensión pelo a pelo, volumen ruso y lifting con tinte. Mirada más profunda,
+      sin necesidad de rímel en el día a día.
+    </p>
+    <ul class="service-list">
+      <li><span>Extensión pelo a pelo</span><span class="price">S/ 70</span></li>
+      <li><span>Volumen ruso</span><span class="price">S/ 90</span></li>
+      <li><span>Lifting de pestañas + tinte</span><span class="price">S/ 45</span></li>
+      <li><span>Retoque (2-3 semanas)</span><span class="price">S/ 40</span></li>
+    </ul>
+    <a class="btn btn-line" id="whatsCtaPestanas" target="_blank" rel="noopener">Reservar pestañas</a>
+  </div>
+</section>
+
+<!-- ===== ESTILISMO ===== -->
+<section class="service-block" id="estilismo">
+  <div class="service-visual" data-pattern="estilismo" aria-hidden="true"></div>
+  <div class="service-content">
+    <p class="eyebrow">Cabello &amp; asesoría de imagen</p>
+    <h3 class="service-title">Estilismo</h3>
+    <p class="service-copy">
+      Corte, peinado, color y asesoría de imagen para eventos o para tu día a día.
+      Trabajamos contigo el estilo que mejor te representa.
+    </p>
+    <ul class="service-list">
+      <li><span>Corte + peinado</span><span class="price">S/ 50</span></li>
+      <li><span>Color / mechas</span><span class="price">Desde S/ 120</span></li>
+      <li><span>Peinado para evento</span><span class="price">S/ 80</span></li>
+      <li><span>Asesoría de imagen</span><span class="price">S/ 60</span></li>
+    </ul>
+    <a class="btn btn-line" id="whatsCtaEstilismo" target="_blank" rel="noopener">Reservar estilismo</a>
+  </div>
+</section>
+
+<!-- ===== GALERÍA ===== -->
+<section class="gallery" id="galeria">
+  <p class="eyebrow">Inspiración</p>
+  <h2 class="section-title">Un vistazo al estilo del estudio</h2>
+  <div class="gallery-grid">
+    <div class="gallery-card" data-pattern="unas">
+      <span class="gallery-tag">Uñas</span>
+    </div>
+    <div class="gallery-card" data-pattern="pestanas">
+      <span class="gallery-tag">Pestañas</span>
+    </div>
+    <div class="gallery-card" data-pattern="estilismo">
+      <span class="gallery-tag">Estilismo</span>
+    </div>
+    <div class="gallery-card" data-pattern="mixto">
+      <span class="gallery-tag">Look completo</span>
+    </div>
+  </div>
+  <p class="gallery-note">
+    Fotos reales de trabajos del estudio próximamente — reemplaza estas tarjetas
+    por tus propias imágenes cuando las tengas listas.
+  </p>
+</section>
+
+<!-- ===== TESTIMONIOS ===== -->
+<section class="testimonials">
+  <p class="eyebrow">Clientas</p>
+  <h2 class="section-title">Lo que dicen de su experiencia</h2>
+
+  <div class="testimonial-slider" id="testiSlider">
+    <div class="testimonial active">
+      <p>"Me encantó el detalle en cada uña, se nota el cuidado y la paciencia."</p>
+      <span>— Clienta de uñas</span>
+    </div>
+    <div class="testimonial">
+      <p>"Mis pestañas quedaron naturales pero con mucho más volumen. Súper recomendado."</p>
+      <span>— Clienta de pestañas</span>
+    </div>
+    <div class="testimonial">
+      <p>"La asesoría de imagen cambió por completo cómo elijo mi ropa y peinado."</p>
+      <span>— Clienta de estilismo</span>
+    </div>
+  </div>
+
+  <div class="testimonial-dots" id="testiDots"></div>
+</section>
+
+<!-- ===== RESERVA ===== -->
+<section class="booking" id="reserva">
+  <div class="booking-info">
+    <p class="eyebrow">Reserva tu cita</p>
+    <h2 class="section-title">Cuéntanos qué necesitas</h2>
+    <p class="section-copy">
+      Completa el formulario y se abrirá WhatsApp con tu mensaje listo para enviar.
+      También puedes escribirnos directamente.
+    </p>
+    <ul class="info-list">
+      <li><strong>Horario:</strong> Lun. a Sáb. · 10:00 am – 7:00 pm</li>
+      <li><strong>Ubicación:</strong> Lima, Perú <span class="edit-note">(agregar dirección exacta)</span></li>
+      <li><strong>Instagram:</strong> <span class="edit-note">@tuinstagram</span></li>
+    </ul>
+  </div>
+
+  <form class="booking-form" id="bookingForm">
+    <label>
+      Nombre
+      <input type="text" name="nombre" id="fNombre" required placeholder="Tu nombre">
+    </label>
+    <label>
+      Servicio
+      <select name="servicio" id="fServicio" required>
+        <option value="" disabled selected>Elige un servicio</option>
+        <option value="Uñas">Uñas</option>
+        <option value="Pestañas">Pestañas</option>
+        <option value="Estilismo">Estilismo</option>
+        <option value="Varios servicios">Varios servicios</option>
+      </select>
+    </label>
+    <label>
+      Fecha tentativa
+      <input type="date" name="fecha" id="fFecha">
+    </label>
+    <label>
+      Mensaje (opcional)
+      <textarea name="mensaje" id="fMensaje" rows="3" placeholder="Cuéntanos algo más..."></textarea>
+    </label>
+    <button type="submit" class="btn btn-wine">Enviar por WhatsApp</button>
+  </form>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="#" class="logo brand-name" data-brand>Studio</a>
+    <nav class="footer-nav">
+      <a href="#unas">Uñas</a>
+      <a href="#pestanas">Pestañas</a>
+      <a href="#estilismo">Estilismo</a>
+      <a href="#galeria">Galería</a>
+      <a href="#reserva">Reserva</a>
+    </nav>
+    <div class="footer-social">
+      <span class="edit-note">Instagram · TikTok · Facebook (agregar enlaces)</span>
+    </div>
+  </div>
+  <p class="footer-copy">© <span id="footerYear"></span> <span class="brand-name" data-brand>Studio</span>. Todos los derechos reservados.</p>
+</footer>
+
+<!-- ===== WHATSAPP FLOTANTE ===== -->
+<a class="whatsapp-float" id="whatsFloat" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+    <path d="M16.02 3C9.4 3 4.02 8.38 4.02 15c0 2.22.6 4.3 1.65 6.09L4 29l8.1-1.63A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.62 28 15S22.64 3 16.02 3zm0 21.6c-1.9 0-3.68-.53-5.2-1.44l-.37-.22-4.8.97 1-4.67-.24-.38A9.55 9.55 0 0 1 6.4 15c0-5.3 4.32-9.6 9.62-9.6 5.3 0 9.6 4.3 9.6 9.6s-4.3 9.6-9.6 9.6zm5.28-7.2c-.29-.15-1.7-.84-1.97-.94-.26-.1-.46-.15-.65.15-.19.29-.75.94-.92 1.13-.17.19-.34.22-.63.07-.29-.15-1.22-.45-2.32-1.44-.86-.77-1.44-1.71-1.6-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.65-1.57-.89-2.15-.23-.56-.47-.48-.65-.49h-.56c-.19 0-.5.07-.77.36s-1 .98-1 2.39 1.03 2.77 1.17 2.96c.15.19 2.02 3.09 4.9 4.33.69.3 1.22.48 1.64.61.69.22 1.31.19 1.81.11.55-.08 1.7-.7 1.94-1.37.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34z"/>
+  </svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
